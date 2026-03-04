@@ -1,0 +1,7 @@
+{
+  "name": "verifcourses",
+  "description": "Un compagnon de shopping intelligent qui scanne les articles et suit les prix pour éviter les surprises à la caisse. Comparez les prix en rayon avec les totaux du panier en temps réel.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
